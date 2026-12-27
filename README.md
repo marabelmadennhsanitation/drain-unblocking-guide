@@ -39,3 +39,9 @@ Differentiate one slow fixture from multiple affected fixtures before choosing a
 Service visits are arranged subject to scope, access, availability and local requirements. These materials are educational and do not replace a site inspection.
 
 تُنسّق الزيارة بعد تأكيد المنطقة ونطاق العمل وإمكانية الوصول والموعد والمتطلبات المحلية. هذا دليل توعوي وليس تشخيصًا للعقار.
+
+
+## Related published educational content | مواد توعوية منشورة ذات صلة
+
+- [Reddit — تسليك المجاري في الإمارات السبع](https://www.reddit.com/r/u_maribsanitation1/comments/1yude6d/)
+- [Medium — تسليك المجاري في الإمارات: لماذا يعود الانسداد بعد التنظيف ومتى نحتاج إلى فحص خطوط الصرف؟](https://medium.com/p/0dbc2211e48e)
