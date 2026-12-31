@@ -75,3 +75,26 @@ Service visits are arranged subject to scope, access, availability and local req
 
 - [Reddit — تسليك المجاري في الإمارات السبع](https://www.reddit.com/r/u_maribsanitation1/comments/1yude6d/)
 - [Medium — تسليك المجاري في الإمارات: لماذا يعود الانسداد بعد التنظيف ومتى نحتاج إلى فحص خطوط الصرف؟](https://medium.com/p/0dbc2211e48e)
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Reddit — الشارقة: تشخيص انسداد المطابخ والحمامات](https://www.reddit.com/user/maribsanitation1/comments/1yvq5hl/)
+- [Reddit — دبي: تكرار انسداد الشقق والفلل](https://www.reddit.com/user/maribsanitation1/comments/1yvq9fx/)
+- [Reddit — رأس الخيمة: صرف الفيلا ومصرف الحوش](https://www.reddit.com/user/maribsanitation1/comments/1yvqdhw/)
+- [Reddit — أبوظبي: تشخيص الخطوط المشتركة](https://www.reddit.com/user/maribsanitation1/comments/1yvqfl8/)
+- [Reddit — عجمان: فحص التصريف قبل الاستلام وبعد الانتقال](https://www.reddit.com/user/maribsanitation1/comments/1yvqjex/)
+- [Reddit — أم القيوين: انسداد الخط أم امتلاء البيارة الخاصة؟](https://www.reddit.com/user/maribsanitation1/comments/1yvqn0u/)
+- [Reddit — الفجيرة: الانسداد وتجمع المياه بعد الأمطار](https://www.reddit.com/user/maribsanitation1/comments/1yvqsa1/)
+- [TikTok — تسليك المجاري في الشارقة](https://www.tiktok.com/@marab_elmadennh_ph/video/7724795377085320454)
+- [TikTok — تسليك المجاري في دبي](https://www.tiktok.com/@marab_elmadennh_ph/video/7724796272565112065)
+- [TikTok — تسليك المجاري في رأس الخيمة](https://www.tiktok.com/@marab_elmadennh_ph/video/7724799371841195265)
+- [TikTok — تسليك المجاري في أبوظبي](https://www.tiktok.com/@marab_elmadennh_ph/video/7724803996908555528)
+- [TikTok — تسليك المجاري في عجمان](https://www.tiktok.com/@marab_elmadennh_ph/video/7724809589480295700)
+- [TikTok — مصرف واحد أم أكثر من مصرف؟](https://www.tiktok.com/@marab_elmadennh_ph/video/7723820066445233428)
+- [X — تسليك المجاري في الإمارات](https://x.com/i/status/2137966906229522907)
+- [X — تسليك المجاري في الفجيرة](https://x.com/i/status/2137966475604574391)
+- [X — تسليك المجاري في أم القيوين](https://x.com/i/status/2137966161778315629)
+- [X — تسليك المجاري في عجمان](https://x.com/i/status/2137965822928925005)
